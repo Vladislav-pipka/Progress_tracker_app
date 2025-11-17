@@ -1,0 +1,76 @@
+name: progress_tracker_app
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Navigation
+  go_router: ^14.1.0
+
+  # Networking
+  dio: ^5.4.3+1
+
+  # Storage
+  shared_preferences: ^2.2.3
+
+  # UI & Charts
+  fl_chart: ^0.68.0
+  cupertino_icons: ^1.0.6
+  flutter_animate: ^4.5.0
+
+  # Models & Serialization
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.9.0
+
+  # Utilities
+  flutter_dotenv: ^5.1.0
+  intl: ^0.20.2 # Added for date formatting
+  image_picker: ^1.1.2
+
+  # Splash Screen
+  flutter_native_splash: ^2.4.0
+
+  # App Icons
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  flutter_lints: ^2.0.0
+
+  # Code Generation
+  build_runner: ^2.4.9
+  freezed: ^2.5.2
+  json_serializable: ^6.8.0
+  riverpod_generator: ^2.4.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/l10n/
+
+flutter_native_splash:
+  color: "#673AB7" # deepPurple
+  color_dark: "#212121" # A dark background
+  # image: assets/splash.png # Optional: if you have an image
+  # image_dark: assets/splash_dark.png # Optional: if you have a dark mode image
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "web/icons/Icon-512.png" # TODO: Replace with your own app icon

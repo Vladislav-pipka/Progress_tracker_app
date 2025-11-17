@@ -1,0 +1,138 @@
+{
+    "@@locale": "en",
+    "appTitle": "Progress Tracker",
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "dontHaveAnAccount": "Don't have an account? Register",
+    "failedToLogIn": "Failed to log in",
+    "register": "Register",
+    "firstName": "First Name",
+    "pleaseEnterName": "Please enter your name",
+    "enterAValidEmail": "Enter a valid email",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "confirmPassword": "Confirm Password",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "alreadyHaveAccount": "Already have an account? Login",
+    "registrationSuccessful": "Registration successful! Please log in.",
+    "registrationFailed": "Registration failed.",
+    "navHome": "Home",
+    "navGoals": "Goals",
+    "navProfile": "Profile",
+    "welcomeUser": "Welcome, {firstName}!",
+    "@welcomeUser": {
+        "placeholders": {
+            "firstName": {
+                "type": "String"
+            }
+        }
+    },
+    "welcome": "Welcome!",
+    "progressSummary": "Your Progress Summary",
+    "totalGoals": "Total Goals",
+    "completed": "Completed",
+    "avgProgress": "Avg. Progress",
+    "addNewGoal": "Add a New Goal",
+    "couldNotLoadData": "Could not load data: {error}",
+    "@couldNotLoadData": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "couldNotLoadQuote": "Could not load quote.",
+    "myGoals": "My Goals",
+    "noGoalsYet": "No goals yet. Tap \"+\" to add one!",
+    "failedToLoadGoals": "Failed to load goals: {error}",
+    "@failedToLoadGoals": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "goalDeleted": "Goal deleted successfully",
+    "failedToDeleteGoal": "Failed to delete goal: {error}",
+    "@failedToDeleteGoal": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "deleteGoal": "Delete Goal",
+    "deleteGoalConfirmation": "Are you sure you want to delete this goal?",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "progressUpdated": "Progress updated successfully!",
+    "failedToUpdateProgress": "Failed to update progress: {error}",
+    "@failedToUpdateProgress": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "targetDate": "Target Date",
+    "goalTarget": "Goal Target",
+    "updateProgress": "Update Progress",
+    "saveProgress": "Save Progress",
+    "editGoal": "Edit Goal",
+    "newGoal": "New Goal",
+    "failedToSaveGoal": "Failed to save goal: {error}",
+    "@failedToSaveGoal": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "pleaseFillAllFields": "Please fill all required fields and dates.",
+    "@pleaseFillAllFields": {
+        "description": "Error message when form is not complete"
+    },
+    "startDateDisplay": "Start Date: {date}",
+    "@startDateDisplay": {
+        "description": "Label for displaying the start date",
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "pleaseEnterTitle": "Please enter a title",
+    "description": "Description",
+    "goalTargetExample": "Goal Target (e.g., 100 books, 50 km)",
+    "pleaseEnterTargetValue": "Please enter a target value",
+    "noDateChosen": "No date chosen!",
+    "targetDateDisplay": "Target Date: {date}",
+    "@targetDateDisplay": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "chooseDate": "Choose Date",
+    "profile": "Profile",
+    "overallProgress": "Overall Progress",
+    "noGoalsToTrack": "No goals to track.",
+    "couldNotLoadProgress": "Could not load progress",
+    "error": "Error: {error}",
+    "@error": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "settings": "Settings",
+    "display": "Display",
+    "darkMode": "Dark Mode",
+    "theme": "Theme",
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark",
+    "language": "Language"
+}

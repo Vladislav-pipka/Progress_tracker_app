@@ -1,0 +1,139 @@
+{
+    "@@locale": "ru",
+    "appTitle": "Трекер Прогресса",
+    "login": "Вход",
+    "email": "Email",
+    "password": "Пароль",
+    "dontHaveAnAccount": "Нет аккаунта? Зарегистрируйтесь",
+    "failedToLogIn": "Не удалось войти",
+    "register": "Регистрация",
+    "firstName": "Имя",
+    "pleaseEnterName": "Пожалуйста, введите ваше имя",
+    "enterAValidEmail": "Введите корректный email",
+    "passwordTooShort": "Пароль должен быть не менее 8 символов",
+    "confirmPassword": "Подтвердите пароль",
+    "passwordsDoNotMatch": "Пароли не совпадают",
+    "alreadyHaveAccount": "Уже есть аккаунт? Войти",
+    "registrationSuccessful": "Регистрация прошла успешно! Пожалуйста, войдите.",
+    "registrationFailed": "Не удалось зарегистрироваться.",
+    "navHome": "Главная",
+    "navGoals": "Цели",
+    "navProfile": "Профиль",
+    "welcomeUser": "Добро пожаловать, {firstName}!",
+    "@welcomeUser": {
+        "placeholders": {
+            "firstName": {
+                "type": "String"
+            }
+        }
+    },
+    "welcome": "Добро пожаловать!",
+    "progressSummary": "Ваш суммарный прогресс",
+    "totalGoals": "Всего целей",
+    "completed": "Завершено",
+    "avgProgress": "Средний прогресс",
+    "addNewGoal": "Добавить новую цель",
+    "couldNotLoadData": "Не удалось загрузить данные: {error}",
+    "@couldNotLoadData": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "couldNotLoadQuote": "Не удалось загрузить цитату.",
+    "myGoals": "Мои цели",
+    "noGoalsYet": "Целей пока нет. Нажмите \"+\", чтобы добавить!",
+    "failedToLoadGoals": "Не удалось загрузить цели: {error}",
+    "@failedToLoadGoals": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "goalDeleted": "Цель успешно удалена",
+    "failedToDeleteGoal": "Не удалось удалить цель: {error}",
+    "@failedToDeleteGoal": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "deleteGoal": "Удалить цель",
+    "deleteGoalConfirmation": "Вы уверены, что хотите удалить эту цель?",
+    "cancel": "Отмена",
+    "delete": "Удалить",
+    "progressUpdated": "Прогресс успешно обновлен!",
+    "failedToUpdateProgress": "Не удалось обновить прогресс: {error}",
+    "@failedToUpdateProgress": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "targetDate": "Дата окончания",
+    "goalTarget": "Целевое значение",
+    "updateProgress": "Обновить прогресс",
+    "saveProgress": "Сохранить прогресс",
+    "editGoal": "Редактировать цель",
+    "newGoal": "Новая цель",
+    "failedToSaveGoal": "Не удалось сохранить цель: {error}",
+    "@failedToSaveGoal": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "pleaseFillAllFields": "Пожалуйста, заполните все обязательные поля и даты.",
+    "@pleaseFillAllFields": {
+        "description": "Сообщение об ошибке, когда форма не заполнена"
+    },
+    "startDateDisplay": "Дата начала: {date}",
+    "@startDateDisplay": {
+        "description": "Метка для отображения даты начала",
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "title": "Название",
+    "pleaseEnterTitle": "Пожалуйста, введите название",
+    "description": "Описание",
+    "goalTargetExample": "Целевое значение (напр., 100 книг, 50 км)",
+    "pleaseEnterTargetValue": "Пожалуйста, введите целевое значение",
+    "noDateChosen": "Дата не выбрана!",
+    "targetDateDisplay": "Дата окончания: {date}",
+    "@targetDateDisplay": {
+        "placeholders": {
+            "date": {
+                "type": "String"
+            }
+        }
+    },
+    "chooseDate": "Выбрать дату",
+    "profile": "Профиль",
+    "overallProgress": "Общий прогресс",
+    "noGoalsToTrack": "Нет целей для отслеживания.",
+    "couldNotLoadProgress": "Не удалось загрузить прогресс.",
+    "error": "Ошибка: {error}",
+    "@error": {
+        "placeholders": {
+            "error": {
+                "type": "Object"
+            }
+        }
+    },
+    "settings": "Настройки",
+    "display": "Отображение",
+    "darkMode": "Темная тема",
+    "theme": "Тема",
+    "system": "Системная",
+    "light": "Светлая",
+    "dark": "Темная",
+    "language": "Язык"
+}
