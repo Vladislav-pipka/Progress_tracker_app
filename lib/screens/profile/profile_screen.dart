@@ -35,7 +35,12 @@ class ProfileScreen extends ConsumerWidget {
               goalsAsync.when(
                 data: (goals) {
                   if (goals.isEmpty) return Text(l10n.tr('noGoalsToTrack'));
-                  final double totalProgress = goals.isEmpty ? 0.0 : goals.fold(0.0, (sum, item) => sum + item.progressPercent) / goals.length;
+
+                  // New logic: Calculate progress based on the sum of all values
+                  final double totalCurrentValue = goals.fold(0.0, (sum, item) => sum + item.currentValue);
+                  final double totalTargetValue = goals.fold(0.0, (sum, item) => sum + item.targetValue);
+                  final double totalProgress = totalTargetValue == 0 ? 0.0 : (totalCurrentValue / totalTargetValue) * 100;
+
                   return SizedBox(
                     height: 200,
                     child: Stack(
